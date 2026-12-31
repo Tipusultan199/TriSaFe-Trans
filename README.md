@@ -441,7 +441,7 @@ Before reporting results, verify the following:
 If you use this code or dataset, please cite the related paper:
 
 ```bibtex
-@inproceedings{I will update,
+@inproceedings{sultan2026trisafe,
   title     = {TriSaFe-Trans: A Safety-Aware Multimodal Intent Recognition Pipeline for Assistive Robotics},
   author    = {Sultan, Tipu and Cool, Kody and Liu, Guangping and Tamilselvan, Gajapriya and Babaiasl, Madi},
   booktitle = {Proceedings of the IEEE RAS/EMBS International Conference on Biomedical Robotics and Biomechatronics},
